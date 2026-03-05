@@ -1,0 +1,9 @@
+{
+  "id": "list-outlines",
+  "name": "List Outlines",
+  "version": "0.0.1",
+  "minAppVersion": "1.0.0",
+  "description": "Shows headings nested inside list items in the outline view.",
+  "author": "David Grant",
+  "isDesktopOnly": false
+}

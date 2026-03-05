@@ -1,0 +1,14 @@
+{
+  "name": "list-outlines",
+  "version": "0.0.1",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild main.ts --bundle --external:obsidian --outfile=main.js --format=cjs --platform=node",
+    "dev": "esbuild main.ts --bundle --external:obsidian --outfile=main.js --format=cjs --platform=node --watch"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest"
+  }
+}

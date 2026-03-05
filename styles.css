@@ -1,0 +1,35 @@
+.list-outlines-empty {
+  padding: 12px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.list-outlines-list {
+  padding: 8px 0;
+}
+
+.list-outlines-item {
+  padding: 4px 12px;
+  cursor: pointer;
+  display: flex;
+  gap: 6px;
+  border-radius: 4px;
+}
+
+.list-outlines-item:hover {
+  background: var(--background-modifier-hover);
+}
+
+.list-outlines-number {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.list-outlines-title {
+  color: var(--text-normal);
+}
+
+.depth-0 { padding-left: 12px; }
+.depth-1 { padding-left: 28px; }
+.depth-2 { padding-left: 44px; }
+.depth-3 { padding-left: 60px; }
